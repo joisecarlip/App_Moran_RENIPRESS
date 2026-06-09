@@ -1,0 +1,17 @@
+streamlit
+pandas
+numpy
+geopandas
+shapely
+pyproj
+fiona
+pyogrio
+rtree
+libpysal
+esda
+scipy
+folium
+streamlit-folium
+branca
+plotly
+openpyxl
