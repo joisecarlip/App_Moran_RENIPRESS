@@ -499,8 +499,6 @@ if res:
         **LH:** valor bajo rodeado de valores altos.
         """)
 
-with tab_datos:
-    st.dataframe(datos, use_container_width=True, height=560)
 else:
     with tab_mapa:
         st.info("Configura los campos y presiona Calcular Moran y LISA.")
@@ -512,3 +510,6 @@ else:
         st.info("Aún no hay resultados.")
     with tab_interp:
         st.info("Aún no hay resultados.")
+
+with tab_datos:
+    st.dataframe(datos, use_container_width=True, height=560)
